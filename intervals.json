@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:19:43.891778",
+  "generated_at": "2026-12-04T04:40:23.894830",
   "schema_version": 1,
   "version": "3.123-HH",
   "script_hash": "a3b8d82fba7f",
@@ -329,6 +329,62 @@
           "w_bal_start": 16000,
           "w_bal_end": 16000,
           "training_load": 68.57387
+        }
+      ],
+      "zone_basis": "power"
+    },
+    {
+      "activity_id": "i217880494",
+      "date": "2026-12-04",
+      "start_datetime": "2026-12-04T01:26:52",
+      "type": "VirtualRide",
+      "name": "Zwift - Classique in London",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 769,
+          "moving_secs": 769,
+          "start_secs": 0,
+          "end_secs": 769,
+          "avg_power": 91,
+          "max_power": 178,
+          "avg_hr": 116,
+          "max_hr": 127,
+          "min_hr": 91,
+          "avg_cadence": 80.068924,
+          "zone": 1,
+          "w_bal_start": 16000,
+          "w_bal_end": 16000,
+          "training_load": 5.6655006
+        }
+      ],
+      "zone_basis": "power"
+    },
+    {
+      "activity_id": "i217874609",
+      "date": "2026-12-03",
+      "start_datetime": "2026-12-03T23:47:28",
+      "type": "VirtualRide",
+      "name": "Zwift - Foundation",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 5771,
+          "moving_secs": 5771,
+          "start_secs": 0,
+          "end_secs": 5771,
+          "avg_power": 135,
+          "max_power": 150,
+          "avg_hr": 131,
+          "max_hr": 142,
+          "min_hr": 79,
+          "avg_cadence": 84.34102,
+          "zone": 2,
+          "w_bal_start": 16000,
+          "w_bal_end": 16000,
+          "training_load": 77.418175
         }
       ],
       "zone_basis": "power"
