@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-16T22:17:01.896192",
+  "generated_at": "2026-12-10T13:11:02.230626",
   "source": "Intervals.icu API",
   "data_range": {
     "earliest": "2019-06-03",
-    "latest": "2026-11-16"
+    "latest": "2026-12-10"
   },
   "power": {
     "5s": 644.0,

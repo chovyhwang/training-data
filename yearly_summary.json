@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T22:17:01.896192",
+  "generated_at": "2026-12-10T13:11:02.230626",
   "source": "Intervals.icu API",
   "years": [
     {
@@ -165,20 +165,20 @@
     },
     {
       "year": 2026,
-      "activity_count": 68,
-      "total_hours": 73.9,
-      "total_tss": 3651.0,
-      "distance_km": 2058.7,
-      "elevation_m": 5771.0,
-      "ctl_peak": 26.9,
+      "activity_count": 77,
+      "total_hours": 85.8,
+      "total_tss": 4244.0,
+      "distance_km": 2394.4,
+      "elevation_m": 7819.0,
+      "ctl_peak": 27.2,
       "atl_peak": 44.5,
       "ftp_peak_reported": 200.0,
       "eftp_peak_reported": 189.0,
       "avg_weight_kg": 74.0,
-      "longest_activity_hours": 2.48,
+      "longest_activity_hours": 2.59,
       "max_activity_tss": 166.0,
       "power_curve_watts": {
-        "5s": 523.0,
+        "5s": 625.0,
         "30s": 414.0,
         "1m": 351.0,
         "5m": 230.0,

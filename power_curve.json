@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T22:17:01.896192",
+  "generated_at": "2026-12-10T13:11:02.230626",
   "source": "Intervals.icu power-curves API",
   "curve_error": null,
   "anchors_seconds": {
@@ -13,7 +13,7 @@
   "curves": {
     "all_time": {
       "start": "2019-06-03",
-      "end": "2026-11-16",
+      "end": "2026-12-10",
       "anchors_watts": {
         "5s": 644.0,
         "30s": 453.0,
@@ -111,7 +111,7 @@
       "start": "2026-01-01",
       "end": "2026-12-31",
       "anchors_watts": {
-        "5s": 523.0,
+        "5s": 625.0,
         "30s": 414.0,
         "1m": 351.0,
         "5m": 230.0,

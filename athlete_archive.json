@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-16T22:17:01.896192",
+  "generated_at": "2026-12-10T13:11:02.230626",
   "source": "Intervals.icu API",
   "data_range": {
     "earliest": "2019-06-03",
-    "latest": "2026-11-16"
+    "latest": "2026-12-10"
   },
   "counts": {
-    "activities": 597,
+    "activities": 606,
     "weight_records": 1,
     "years": 8
   },
@@ -180,20 +180,20 @@
     },
     {
       "year": 2026,
-      "activity_count": 68,
-      "total_hours": 73.9,
-      "total_tss": 3651.0,
-      "distance_km": 2058.7,
-      "elevation_m": 5771.0,
-      "ctl_peak": 26.9,
+      "activity_count": 77,
+      "total_hours": 85.8,
+      "total_tss": 4244.0,
+      "distance_km": 2394.4,
+      "elevation_m": 7819.0,
+      "ctl_peak": 27.2,
       "atl_peak": 44.5,
       "ftp_peak_reported": 200.0,
       "eftp_peak_reported": 189.0,
       "avg_weight_kg": 74.0,
-      "longest_activity_hours": 2.48,
+      "longest_activity_hours": 2.59,
       "max_activity_tss": 166.0,
       "power_curve_watts": {
-        "5s": 523.0,
+        "5s": 625.0,
         "30s": 414.0,
         "1m": 351.0,
         "5m": 230.0,
@@ -203,11 +203,11 @@
     }
   ],
   "personal_bests": {
-    "generated_at": "2026-11-16T22:17:01.896192",
+    "generated_at": "2026-12-10T13:11:02.230626",
     "source": "Intervals.icu API",
     "data_range": {
       "earliest": "2019-06-03",
-      "latest": "2026-11-16"
+      "latest": "2026-12-10"
     },
     "power": {
       "5s": 644.0,
@@ -226,6 +226,615 @@
     "longest_activity_seconds": 29794
   },
   "activities": [
+    {
+      "date": "2026-12-10",
+      "start_datetime": "2026-12-10T12:00:32",
+      "id": "i220672198",
+      "name": "Zwift - 230x5",
+      "type": "VirtualRide",
+      "indoor": true,
+      "moving_seconds": 3932,
+      "elapsed_seconds": 3934,
+      "distance_km": 32.95,
+      "avg_speed_kph": 30.15,
+      "max_speed_kph": 47.21,
+      "elevation_m": 178.0,
+      "avg_power": 140.0,
+      "normalized_power": 166.0,
+      "avg_hr": 141.0,
+      "max_hr": 169.0,
+      "avg_cadence": 86.1,
+      "intensity_pct": 83.0,
+      "variability_index": 1.186,
+      "decoupling_pct": 7.9,
+      "efficiency_factor": 1.177,
+      "tss": 75.0,
+      "calories": 525,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 1834
+        },
+        {
+          "id": "Z2",
+          "secs": 1180
+        },
+        {
+          "id": "Z3",
+          "secs": 24
+        },
+        {
+          "id": "Z4",
+          "secs": 11
+        },
+        {
+          "id": "Z5",
+          "secs": 883
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 10
+        }
+      ],
+      "hr_zone_times": [
+        1595,
+        1320,
+        319,
+        698,
+        0,
+        0,
+        0
+      ],
+      "interval_summary": [
+        "5x 2m59s 230w"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "start_datetime": "2026-12-07T22:57:37",
+      "id": "i219521757",
+      "name": "Zwift - Foundation",
+      "type": "VirtualRide",
+      "indoor": true,
+      "moving_seconds": 6640,
+      "elapsed_seconds": 6642,
+      "distance_km": 39.63,
+      "avg_speed_kph": 21.48,
+      "max_speed_kph": 81.64,
+      "elevation_m": 840.0,
+      "avg_power": 135.0,
+      "normalized_power": 138.0,
+      "avg_hr": 136.0,
+      "max_hr": 147.0,
+      "avg_cadence": 84.0,
+      "intensity_pct": 69.0,
+      "variability_index": 1.022,
+      "decoupling_pct": -0.91,
+      "efficiency_factor": 1.015,
+      "tss": 88.0,
+      "calories": 858,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 1040
+        },
+        {
+          "id": "Z2",
+          "secs": 5600
+        },
+        {
+          "id": "Z3",
+          "secs": 0
+        },
+        {
+          "id": "Z4",
+          "secs": 0
+        },
+        {
+          "id": "Z5",
+          "secs": 0
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 0
+        }
+      ],
+      "hr_zone_times": [
+        2235,
+        4405,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "start_datetime": "2026-12-04T01:26:52",
+      "id": "i217880494",
+      "name": "Zwift - Classique in London",
+      "type": "VirtualRide",
+      "indoor": true,
+      "moving_seconds": 768,
+      "elapsed_seconds": 768,
+      "distance_km": 6.2,
+      "avg_speed_kph": 29.01,
+      "max_speed_kph": 39.14,
+      "elevation_m": 25.0,
+      "avg_power": 92.0,
+      "normalized_power": 103.0,
+      "avg_hr": 116.0,
+      "max_hr": 127.0,
+      "avg_cadence": 81.8,
+      "intensity_pct": 51.5,
+      "variability_index": 1.12,
+      "decoupling_pct": -4.87,
+      "efficiency_factor": 0.888,
+      "tss": 6.0,
+      "calories": 67,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 543
+        },
+        {
+          "id": "Z2",
+          "secs": 212
+        },
+        {
+          "id": "Z3",
+          "secs": 14
+        },
+        {
+          "id": "Z4",
+          "secs": 0
+        },
+        {
+          "id": "Z5",
+          "secs": 0
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 1
+        }
+      ],
+      "hr_zone_times": [
+        769,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "start_datetime": "2026-12-03T23:47:28",
+      "id": "i217874609",
+      "name": "Zwift - Foundation",
+      "type": "VirtualRide",
+      "indoor": true,
+      "moving_seconds": 5770,
+      "elapsed_seconds": 5770,
+      "distance_km": 53.92,
+      "avg_speed_kph": 33.63,
+      "max_speed_kph": 42.67,
+      "elevation_m": 83.0,
+      "avg_power": 136.0,
+      "normalized_power": 139.0,
+      "avg_hr": 132.0,
+      "max_hr": 142.0,
+      "avg_cadence": 85.1,
+      "intensity_pct": 69.5,
+      "variability_index": 1.022,
+      "decoupling_pct": -0.05,
+      "efficiency_factor": 1.053,
+      "tss": 77.0,
+      "calories": 748,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 777
+        },
+        {
+          "id": "Z2",
+          "secs": 4993
+        },
+        {
+          "id": "Z3",
+          "secs": 0
+        },
+        {
+          "id": "Z4",
+          "secs": 0
+        },
+        {
+          "id": "Z5",
+          "secs": 0
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 0
+        }
+      ],
+      "hr_zone_times": [
+        4915,
+        855,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "start_datetime": "2026-11-27T23:12:35",
+      "id": "i215388733",
+      "name": "Zwift - Foundation",
+      "type": "VirtualRide",
+      "indoor": true,
+      "moving_seconds": 6027,
+      "elapsed_seconds": 6029,
+      "distance_km": 54.29,
+      "avg_speed_kph": 32.41,
+      "max_speed_kph": 43.31,
+      "elevation_m": 84.0,
+      "avg_power": 127.0,
+      "normalized_power": 128.0,
+      "avg_hr": 131.0,
+      "max_hr": 141.0,
+      "avg_cadence": 84.9,
+      "intensity_pct": 64.0,
+      "variability_index": 1.008,
+      "decoupling_pct": -1.24,
+      "efficiency_factor": 0.977,
+      "tss": 69.0,
+      "calories": 730,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 1026
+        },
+        {
+          "id": "Z2",
+          "secs": 5001
+        },
+        {
+          "id": "Z3",
+          "secs": 0
+        },
+        {
+          "id": "Z4",
+          "secs": 0
+        },
+        {
+          "id": "Z5",
+          "secs": 0
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 0
+        }
+      ],
+      "hr_zone_times": [
+        5838,
+        189,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "start_datetime": "2026-11-26T23:40:00",
+      "id": "i214992395",
+      "name": "Zwift - Foundation",
+      "type": "VirtualRide",
+      "indoor": true,
+      "moving_seconds": 4855,
+      "elapsed_seconds": 4857,
+      "distance_km": 43.41,
+      "avg_speed_kph": 32.17,
+      "max_speed_kph": 42.3,
+      "elevation_m": 65.0,
+      "avg_power": 125.0,
+      "normalized_power": 127.0,
+      "avg_hr": 132.0,
+      "max_hr": 145.0,
+      "avg_cadence": 83.5,
+      "intensity_pct": 63.5,
+      "variability_index": 1.016,
+      "decoupling_pct": 0.38,
+      "efficiency_factor": 0.962,
+      "tss": 54.0,
+      "calories": 579,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 1044
+        },
+        {
+          "id": "Z2",
+          "secs": 3811
+        },
+        {
+          "id": "Z3",
+          "secs": 0
+        },
+        {
+          "id": "Z4",
+          "secs": 0
+        },
+        {
+          "id": "Z5",
+          "secs": 0
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 0
+        }
+      ],
+      "hr_zone_times": [
+        4082,
+        773,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "start_datetime": "2026-11-23T11:33:58",
+      "id": "i213511443",
+      "name": "\uadc0\uc7a5\uc548",
+      "description": "SL9 6.1kg\n\ud391\uc2e0 \uac15\ub9bc\ud83d\ude07\n\n\u25fe\ufe0f 11\uc6d4 23\uc77c \ud6c8\ub828\uc0c1\ud0dc \u25fe\ufe0f\n\ud83d\ude10 \uc800\ubd80\ud558 \ud14c\uc774\ud37c\ub9c1 (226)\n\ud83c\udf33 \uccb4\ub825 26, \ud53c\ub85c 40, \uade0\ud615 -14\n\n\u25fe\ufe0f \ub77c\uc774\ub529 \uc885\ud569 \u25fe\ufe0f\n\ud83d\udc37 \ud15c\ud3ec \ud6c8\ub828 (\uc911\uc800\uac15\ub3c4)\n\ud83c\udff7\ufe0f \uba58\ud0c8 \ubc0f \uc9d1\uc911\ub825 \uac15\ud654, \uafb8\uc900\ud55c \ud398\uc774\uc2a4, \uc131\ucde8\uac10\n\ud83d\udeb5 \ud790\ud074\ub77c\uc784 \ub77c\uc774\ub529\n\ud83d\udcca R\ud30c\uc6cc 157, \uac15\ub3c4 0.81, \ud6c8\ub828\ub7c9 168\n\u2728 \ud68c\ubcf5\uc2dc\uac04 48 \uc2dc\uac04\n\n\u25fe\ufe0f \ud53c\ud06c\ud30c\uc6cc \ubd84\uc11d \u25fe\ufe0f\n\u26a1 15\ucd08 481w (108%) \ud83c\udfc6 PR\n\u26a1 1\ubd84 300w (85%) \n\u26a1 2\ubd84 229w (78%) \n\u26a1 5\ubd84 205w (89%) \n\u26a1 10\ubd84 187w (98%) \n\u26a1 20\ubd84 161w (90%) \n\u26a1 40\ubd84 135w (84%) \n\u26a1 1\uc2dc\uac04 137w (90%) \n\u26a1 2\uc2dc\uac04 118w (90%) \n\u26a1 4\uc2dc\uac04 83w (42%) \n\n\u25fe\ufe0f \ud30c\uc6cc\uc601\uc5ed \ubd84\uc11d \u25fe\ufe0f\n\u26aa 1\uc601\uc5ed 21% (-5%)\n\ud83d\udd35 2\uc601\uc5ed 29% (-25%)\n\ud83d\udfe2 3\uc601\uc5ed 26% (+19%)\n\ud83d\udfe1 4\uc601\uc5ed 13% (+3%)\n\ud83d\udfe0 5\uc601\uc5ed 6% (+4%)\n\ud83d\udd34 6\uc601\uc5ed 3% (+2%)\n\u2b55 7\uc601\uc5ed 1% (+1%)\n\n\u25fe\ufe0f \uc2ec\ubc15\uc601\uc5ed \ubd84\uc11d \u25fe\ufe0f\n\ud83e\udd0d 1\uc601\uc5ed 0%\n\ud83d\udc99 2\uc601\uc5ed 5%\n\ud83d\udc9a 3\uc601\uc5ed 40%\n\ud83d\udc9b 4\uc601\uc5ed 50%\n\ud83e\udde1 5\uc601\uc5ed 5%\n\n\u25fe\ufe0f \ubb34\uc0b0\uc18c\uc6b4\ub3d9 \ubd84\uc11d \u25fe\ufe0f\n\ud83d\udd6f\ufe0f \uc131\ub0e5\uac1c\ube44 8.4\n\u231b \ubb34\uc0b0\uc18c \uc9c0\uc18d\uc2dc\uac04 19m 42s\n\ud83c\udfcb \ubb34\uc0b0\uc18c \uc6b4\ub3d9\ub7c9 52kJ\n\ud83d\udd0b \ubb34\uc0b0\uc18c \ucd5c\ub300\ubc29\uc804 49.9%\n\n\u25fe\ufe0f \uc5d0\ub108\uc9c0 \ub300\uc0ac \ubd84\uc11d \u25fe\ufe0f\n\ud83d\udd25 \uc18c\ubaa8\uce7c\ub85c\ub9ac 1182\n\ud83e\uddc0 \uc9c0\ubc29\uc5f0\uc18c 40.8%\n\ud83c\udf5e \ud0c4\uc218\ud654\ubb3c\uc5f0\uc18c 59.2%\n\u23f2 \uc9c0\ubc29\uac10\ub7c9\ucd94\uc815 51.9g\n\n\n\n\ud83d\udd17https://www.strava.com/clubs/riduck\n\ud83d\udd17https://riduck.com",
+      "type": "Ride",
+      "indoor": false,
+      "moving_seconds": 9332,
+      "elapsed_seconds": 14719,
+      "distance_km": 57.53,
+      "avg_speed_kph": 22.24,
+      "max_speed_kph": 58.05,
+      "elevation_m": 648.0,
+      "avg_power": 126.0,
+      "normalized_power": 157.0,
+      "avg_hr": 154.0,
+      "max_hr": 188.0,
+      "avg_cadence": 80.5,
+      "intensity_pct": 78.5,
+      "variability_index": 1.246,
+      "decoupling_pct": 6.59,
+      "efficiency_factor": 1.019,
+      "tss": 160.0,
+      "calories": 1185,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 2962
+        },
+        {
+          "id": "Z2",
+          "secs": 2732
+        },
+        {
+          "id": "Z3",
+          "secs": 2076
+        },
+        {
+          "id": "Z4",
+          "secs": 879
+        },
+        {
+          "id": "Z5",
+          "secs": 406
+        },
+        {
+          "id": "Z6",
+          "secs": 194
+        },
+        {
+          "id": "Z7",
+          "secs": 83
+        },
+        {
+          "id": "SS",
+          "secs": 1301
+        }
+      ],
+      "hr_zone_times": [
+        877,
+        3411,
+        1303,
+        3280,
+        321,
+        127,
+        13
+      ],
+      "interval_summary": [
+        "1x 18s 403w",
+        "2x 82s 230w",
+        "2x 51s 219w",
+        "1x 81s 189w"
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "start_datetime": "2026-11-21T00:36:50",
+      "id": "i212551842",
+      "name": "Zwift - Foundation",
+      "type": "VirtualRide",
+      "indoor": true,
+      "moving_seconds": 4820,
+      "elapsed_seconds": 4825,
+      "distance_km": 43.78,
+      "avg_speed_kph": 32.67,
+      "max_speed_kph": 42.76,
+      "elevation_m": 68.0,
+      "avg_power": 125.0,
+      "normalized_power": 127.0,
+      "avg_hr": 134.0,
+      "max_hr": 142.0,
+      "avg_cadence": 83.4,
+      "intensity_pct": 63.5,
+      "variability_index": 1.016,
+      "decoupling_pct": -0.97,
+      "efficiency_factor": 0.948,
+      "tss": 54.0,
+      "calories": 573,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 1016
+        },
+        {
+          "id": "Z2",
+          "secs": 3804
+        },
+        {
+          "id": "Z3",
+          "secs": 0
+        },
+        {
+          "id": "Z4",
+          "secs": 0
+        },
+        {
+          "id": "Z5",
+          "secs": 0
+        },
+        {
+          "id": "Z6",
+          "secs": 0
+        },
+        {
+          "id": "Z7",
+          "secs": 0
+        },
+        {
+          "id": "SS",
+          "secs": 0
+        }
+      ],
+      "hr_zone_times": [
+        2691,
+        2129,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "start_datetime": "2026-11-16T23:12:03",
+      "id": "i213483337",
+      "name": "Ride",
+      "type": "Ride",
+      "indoor": false,
+      "moving_seconds": 836,
+      "elapsed_seconds": 981,
+      "distance_km": 3.95,
+      "avg_speed_kph": 17.16,
+      "max_speed_kph": 42.57,
+      "elevation_m": 57.0,
+      "avg_power": 98.0,
+      "normalized_power": 133.0,
+      "avg_cadence": 70.1,
+      "intensity_pct": 66.5,
+      "variability_index": 1.357,
+      "tss": 10.0,
+      "calories": 82,
+      "power_zone_times": [
+        {
+          "id": "Z1",
+          "secs": 459
+        },
+        {
+          "id": "Z2",
+          "secs": 138
+        },
+        {
+          "id": "Z3",
+          "secs": 179
+        },
+        {
+          "id": "Z4",
+          "secs": 20
+        },
+        {
+          "id": "Z5",
+          "secs": 16
+        },
+        {
+          "id": "Z6",
+          "secs": 15
+        },
+        {
+          "id": "Z7",
+          "secs": 9
+        },
+        {
+          "id": "SS",
+          "secs": 57
+        }
+      ]
+    },
     {
       "date": "2026-11-16",
       "start_datetime": "2026-11-16T14:03:51",
@@ -40076,6 +40685,22 @@
     {
       "date": "2019-08-20",
       "start_datetime": "2019-08-20T17:47:49",
+      "id": "i171666926",
+      "name": "TODO",
+      "type": "Ride",
+      "indoor": false,
+      "moving_seconds": 3961,
+      "elapsed_seconds": 5873,
+      "distance_km": 26.03,
+      "avg_speed_kph": 23.37,
+      "max_speed_kph": 36.2,
+      "elevation_m": 22.0,
+      "avg_cadence": 79.9,
+      "tss": 0.0
+    },
+    {
+      "date": "2019-08-20",
+      "start_datetime": "2019-08-20T17:47:49",
       "id": "i171641698",
       "name": "\uae30\ubcf8\uac12",
       "type": "Ride",
@@ -40107,18 +40732,18 @@
     },
     {
       "date": "2019-08-20",
-      "start_datetime": "2019-08-20T17:47:49",
-      "id": "i171666926",
+      "start_datetime": "2019-08-20T15:49:43",
+      "id": "i171667994",
       "name": "TODO",
       "type": "Ride",
       "indoor": false,
-      "moving_seconds": 3961,
-      "elapsed_seconds": 5873,
-      "distance_km": 26.03,
-      "avg_speed_kph": 23.37,
-      "max_speed_kph": 36.2,
+      "moving_seconds": 3907,
+      "elapsed_seconds": 4918,
+      "distance_km": 26.28,
+      "avg_speed_kph": 24.32,
+      "max_speed_kph": 43.67,
       "elevation_m": 22.0,
-      "avg_cadence": 79.9,
+      "avg_cadence": 78.1,
       "tss": 0.0
     },
     {
@@ -40154,19 +40779,19 @@
       ]
     },
     {
-      "date": "2019-08-20",
-      "start_datetime": "2019-08-20T15:49:43",
-      "id": "i171667994",
-      "name": "TODO",
+      "date": "2019-08-17",
+      "start_datetime": "2019-08-17T11:53:19",
+      "id": "i171641681",
+      "name": "\uae30\ubcf8\uac12",
       "type": "Ride",
       "indoor": false,
-      "moving_seconds": 3907,
-      "elapsed_seconds": 4918,
-      "distance_km": 26.28,
-      "avg_speed_kph": 24.32,
-      "max_speed_kph": 43.67,
-      "elevation_m": 22.0,
-      "avg_cadence": 78.1,
+      "moving_seconds": 1046,
+      "elapsed_seconds": 1513,
+      "distance_km": 5.8,
+      "avg_speed_kph": 20.11,
+      "max_speed_kph": 47.75,
+      "elevation_m": 2.0,
+      "avg_cadence": 69.4,
       "tss": 0.0
     },
     {
@@ -40186,19 +40811,19 @@
       "tss": 0.0
     },
     {
-      "date": "2019-08-17",
-      "start_datetime": "2019-08-17T11:53:19",
-      "id": "i171641681",
-      "name": "\uae30\ubcf8\uac12",
+      "date": "2019-08-16",
+      "start_datetime": "2019-08-16T23:59:12",
+      "id": "i171666538",
+      "name": "TODO",
       "type": "Ride",
       "indoor": false,
-      "moving_seconds": 1046,
-      "elapsed_seconds": 1513,
-      "distance_km": 5.8,
-      "avg_speed_kph": 20.11,
-      "max_speed_kph": 47.75,
-      "elevation_m": 2.0,
-      "avg_cadence": 69.4,
+      "moving_seconds": 8055,
+      "elapsed_seconds": 12743,
+      "distance_km": 53.44,
+      "avg_speed_kph": 23.94,
+      "max_speed_kph": 384.88,
+      "elevation_m": 46.0,
+      "avg_cadence": 76.2,
       "tss": 0.0
     },
     {
@@ -40234,22 +40859,6 @@
       ]
     },
     {
-      "date": "2019-08-16",
-      "start_datetime": "2019-08-16T23:59:12",
-      "id": "i171666538",
-      "name": "TODO",
-      "type": "Ride",
-      "indoor": false,
-      "moving_seconds": 8055,
-      "elapsed_seconds": 12743,
-      "distance_km": 53.44,
-      "avg_speed_kph": 23.94,
-      "max_speed_kph": 384.88,
-      "elevation_m": 46.0,
-      "avg_cadence": 76.2,
-      "tss": 0.0
-    },
-    {
       "date": "2019-08-14",
       "start_datetime": "2019-08-14T13:50:08",
       "id": "i171641669",
@@ -40262,6 +40871,21 @@
       "avg_speed_kph": 17.07,
       "max_speed_kph": 41.34,
       "elevation_m": 26.0,
+      "tss": 0.0
+    },
+    {
+      "date": "2019-08-05",
+      "start_datetime": "2019-08-05T01:08:02",
+      "id": "i171668722",
+      "name": "TODO",
+      "type": "Ride",
+      "indoor": false,
+      "moving_seconds": 3686,
+      "elapsed_seconds": 4853,
+      "distance_km": 23.46,
+      "avg_speed_kph": 23.14,
+      "max_speed_kph": 37.15,
+      "elevation_m": 21.0,
       "tss": 0.0
     },
     {
@@ -40294,21 +40918,6 @@
       "interval_summary": [
         "1x 1h20m 156bpm"
       ]
-    },
-    {
-      "date": "2019-08-05",
-      "start_datetime": "2019-08-05T01:08:02",
-      "id": "i171668722",
-      "name": "TODO",
-      "type": "Ride",
-      "indoor": false,
-      "moving_seconds": 3686,
-      "elapsed_seconds": 4853,
-      "distance_km": 23.46,
-      "avg_speed_kph": 23.14,
-      "max_speed_kph": 37.15,
-      "elevation_m": 21.0,
-      "tss": 0.0
     },
     {
       "date": "2019-07-20",
