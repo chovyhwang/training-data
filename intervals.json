@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:39:41.965931",
+  "generated_at": "2026-12-23T02:40:20.154819",
   "schema_version": 1,
   "version": "3.123-HH",
   "script_hash": "a3b8d82fba7f",
@@ -443,6 +443,34 @@
           "w_bal_start": 16000,
           "w_bal_end": 16000,
           "training_load": 4.7392187
+        }
+      ],
+      "zone_basis": "power"
+    },
+    {
+      "activity_id": "i226435805",
+      "date": "2026-12-22",
+      "start_datetime": "2026-12-22T23:46:49",
+      "type": "VirtualRide",
+      "name": "Zwift - FOUNDATION",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4834,
+          "moving_secs": 4834,
+          "start_secs": 0,
+          "end_secs": 4834,
+          "avg_power": 133,
+          "max_power": 149,
+          "avg_hr": 139,
+          "max_hr": 151,
+          "min_hr": 95,
+          "avg_cadence": 84.86636,
+          "zone": 2,
+          "w_bal_start": 16000,
+          "w_bal_end": 16000,
+          "training_load": 62.090046
         }
       ],
       "zone_basis": "power"
